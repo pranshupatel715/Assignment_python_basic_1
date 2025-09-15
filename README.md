@@ -1,0 +1,2 @@
+# Assignment_python_basic_1
+Assignment_python_basic_1 theoretical+practical
